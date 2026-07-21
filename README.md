@@ -6,8 +6,6 @@ To-Do List App is a simple yet feature-rich To-Do app built to make productivity
 ## 🚀 Live Demo
 https://sanawebdeveloper098-dev.github.io/to-do-list-app/
 
-## 📸 Screenshots
-
 ## ✨ Features
 -   **CRUD Operations**: Add, Edit, Delete, and Mark tasks as Complete
 -   **Dark & Light Mode**: Toggle theme for better user experience

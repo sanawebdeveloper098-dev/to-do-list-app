@@ -19,7 +19,7 @@ https://sanawebdeveloper098-dev.github.io/to-do-list-app/
 HTML5, CSS3, JavaScript 
 
 ## 🎯 What I Learned
-Building NexusTask during my internship at **Arch Technologies** helped me strengthen my core JavaScript DOM manipulation skills. 
+Building To-Do List App during my internship at **Arch Technologies** helped me strengthen my core JavaScript DOM manipulation skills. 
 The biggest takeaway was focusing on "micro-interactions" - like how a small animation can improve user motivation.
 
 If you liked this project, please give it a ⭐
